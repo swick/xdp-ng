@@ -1,0 +1,3 @@
+interface org.freedesktop.portal.Example
+
+method Prompt() -> (result: bool)

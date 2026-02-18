@@ -1,0 +1,6 @@
+[Unit]
+Description=GNOME Example Portal
+
+[Socket]
+ListenStream=%t/portals/org.freedesktop.portal.Example
+Accept=yes

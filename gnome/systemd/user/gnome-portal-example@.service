@@ -1,0 +1,6 @@
+[Unit]
+Description=GNOME Example Portal
+
+[Service]
+ExecStart=-/home/swick/Projects/xdp-ng/gnome/target/debug/gnome
+
